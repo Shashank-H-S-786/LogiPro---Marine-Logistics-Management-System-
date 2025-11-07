@@ -1,0 +1,19 @@
+{
+  "name": "logipro-dashboard",
+  "version": "1.0.0",
+  "description": "Marine logistics management dashboard",
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "api": "cd server && npm run dev",
+    "start": "concurrently \"npm run api\" \"npm run dev\"",
+    "install-all": "npm install && cd frontend && npm install && cd ../server && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "axios": "^1.13.1",
+    "dotenv": "^17.2.3",
+    "mysql2": "^3.15.3"
+  }
+}
