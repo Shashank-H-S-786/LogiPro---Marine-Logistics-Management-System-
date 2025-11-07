@@ -109,21 +109,8 @@ npm start
 npm run dev
 
 # Backend only (http://localhost:5000)
-npm run api
+npm start
 ```
-
-## 🔐 Demo Credentials
-
-### Customer Login
-- **Email**: alice@example.com
-- **Password**: password (Note: Use actual hashed password from seed data)
-
-### Admin Logins
-- **Admin**: admin@logipro.com / password
-- **Operations**: operations@logipro.com / password
-- **Finance**: finance@logipro.com / password
-
-- **Port Authority**: port@logipro.com / password
 
 ## 🎯 User Roles & Permissions
 
@@ -150,8 +137,6 @@ npm run api
 - Financial reporting
 - Payment tracking
 - Revenue analytics
-
-
 
 ### Port Authority
 - Port operations management
@@ -241,26 +226,5 @@ npm run build
 - Mobile app development
 - Multi-language support
 - Document management system
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Create a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🆘 Support
-
-For support and questions:
-- Create an issue in the repository
-- Contact the development team
-- Check the documentation
-
----
 
 **LogiPro Dashboard** - Streamlining marine logistics management with modern web technologies.
